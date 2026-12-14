@@ -1,0 +1,76 @@
+{
+  "name": "Jickson Saju",
+  "title": "Security Operations Analyst",
+  "tagline": "24/7 SOC monitoring, incident response and threat detection for banking and enterprise environments.",
+  "photo": "profile-cutout.png",
+  "roles": ["Cybersecurity Professional","Security Consultant","SOC Analyst","Threat Hunter","Incident Responder","Security Researcher"],
+  "about": "Results-driven Cybersecurity Consultant and SOC Analyst with 3+ years of experience delivering 24/7 security monitoring, alert triage, incident response and threat detection across dedicated enterprise and banking environments. Specialised in high-throughput banking operations on Splunk Enterprise Security and multi-tenant managed security on IBM QRadar, Microsoft Azure Sentinel and Google Chronicle SecOps. Maps emerging threats to MITRE ATT&CK, cut false-positive alerts by 25%, and aligns SOC operations with NESA IAS and ISO 27001.",
+  "domains": ["Security Operations","Incident Response","Threat Intelligence","Threat Detection","Threat Hunting","Digital Forensics"],
+  "industries": ["Banking","Aviation","Digital Credit Finance","IT Services Consulting"],
+  "focus": ["Detection tuning","Root cause analysis","MITRE ATT&CK mapping","NESA / ISO 27001 alignment"],
+  "email": "jickson949@gmail.com",
+  "phone": "+971 54 144 8531",
+  "location": "Dubai, UAE",
+  "availability": "Immediate joiner (UAE visit visa)",
+  "resumeUrl": "resume.pdf",
+  "github": "",
+  "linkedin": "https://linkedin.com/in/jicksonsaju",
+  "twitter": "",
+  "tryhackme": "",
+  "hackthebox": "",
+  "website": "",
+  "formEndpoint": "",
+  "githubFallback": { "repos": 5, "followers": 0, "following": 0, "stars": 0 },
+  "skills": [
+    { "category": "SIEM & SecOps", "icon": "radar", "items": [
+      {"name":"Splunk Enterprise Security","level":90},{"name":"IBM QRadar","level":85},{"name":"Microsoft Azure Sentinel","level":82},{"name":"Google Chronicle SecOps","level":80}]},
+    { "category": "EDR & Endpoint", "icon": "shield", "items": [
+      {"name":"CrowdStrike Falcon","level":85},{"name":"Defender for Endpoint","level":85},{"name":"Attivo ThreatDefend","level":70},{"name":"Rapid7 InsightIDR","level":70}]},
+    { "category": "Incident Response", "icon": "siren", "items": [
+      {"name":"Alert Triage & Containment","level":92},{"name":"Root Cause Analysis","level":88},{"name":"Threat Hunting & IOC Validation","level":80},{"name":"Malware & Packet Analysis","level":72}]},
+    { "category": "Frameworks & Compliance", "icon": "scale", "items": [
+      {"name":"MITRE ATT&CK","level":88},{"name":"Cyber Kill Chain","level":85},{"name":"NESA IAS","level":82},{"name":"ISO 27001","level":78}]},
+    { "category": "Infrastructure & Tooling", "icon": "terminal", "items": [
+      {"name":"Microsoft Entra ID","level":80},{"name":"Linux / Windows Server","level":78},{"name":"Python & Bash","level":65},{"name":"ServiceNow / JIRA","level":85}]}
+  ],
+  "certifications": [
+    {"name":"CompTIA Security+","issuer":"CompTIA","year":"In progress"},
+    {"name":"Chronicle Certified SOAR Analyst / Developer","issuer":"Google Cloud","year":""},
+    {"name":"Chronicle SIEM/SOAR Fundamentals","issuer":"Google Cloud","year":""},
+    {"name":"IBM Cybersecurity Analyst Specialization","issuer":"IBM","year":""},
+    {"name":"Digital Forensics Essentials (DFE)","issuer":"EC-Council","year":""},
+    {"name":"Fortinet NSE 1, 2, 3","issuer":"Fortinet","year":""},
+    {"name":"AttackIQ: MITRE ATT&CK, Purple Teaming, FIN6 Emulation","issuer":"AttackIQ","year":""},
+    {"name":"EY Cybersecurity Bronze Learning","issuer":"Ernst & Young","year":"2025"},
+    {"name":"EY Applied AI Bronze","issuer":"Ernst & Young","year":"2025"}
+  ],
+  "experience": [
+    {"company":"Ernst & Young India LLP","position":"Associate Cybersecurity Consultant (Banking SOC)","duration":"Dec 2024 – Aug 2026","location":"Kochi, India",
+     "description":["Delivered 24/7 Tier-1/Tier-2 monitoring, triage and escalation across dedicated private banking infrastructure on Splunk ES.","Correlated firewall, proxy, EDR and Entra ID telemetry to detect credential dumping, privilege escalation and lateral movement.","Contained incidents by isolating endpoints, revoking session tokens and blocking malicious IOCs.","Tuned correlation rules with detection engineering, cutting false positives by 25%.","Authored RCAs and post-incident reports against banking SLAs and NESA requirements."],
+     "technologies":["Splunk ES","Microsoft Entra ID","EDR","Firewalls","Web Proxy","NESA IAS"]},
+    {"company":"Cyberproof (UST)","position":"SOC Analyst L1 and Shift Lead","duration":"Mar 2023 – Jul 2024","location":"Thiruvananthapuram, India",
+     "description":["Monitored 4 sectors 24/7: banking, aviation, digital credit finance and IT services.","Investigated alerts with CrowdStrike Falcon and Defender for Endpoint; analysed phishing and worked with CTI to block IOCs.","Led ransomware and CTI investigations and client escalation communications.","Coordinated workload distribution, handovers and active incident response as Shift Lead."],
+     "technologies":["IBM QRadar","Azure Sentinel","Google Chronicle","SOAR","CrowdStrike","Defender"]},
+    {"company":"SOC Experts","position":"Internship Trainee, Defensive Security","duration":"Aug 2022 – Nov 2022","location":"Bengaluru, India",
+     "description":["Built a foundation in network protocols, firewalls, IDS/IPS, malware analysis and threat hunting.","Configured AWS EC2, set up Splunk log ingestion and ran Nessus vulnerability assessments."],
+     "technologies":["Splunk","AWS EC2","Tenable Nessus","IDS/IPS"]}
+  ],
+  "projects": [
+    {"name":"Banking SOC Detection Tuning","category":"Threat Intelligence","description":"Reworked correlation rules and thresholds on Splunk ES with detection engineering, reducing alert fatigue and false positives by 25%.","technologies":["Splunk ES","SPL","MITRE ATT&CK"],"github":"","demo":"","image":""},
+    {"name":"Ransomware & CTI Investigations","category":"Malware Analysis","description":"Led high-priority ransomware and threat-intel alert investigations across multi-tenant clients, from host telemetry to client escalation.","technologies":["CrowdStrike","QRadar","OSINT"],"github":"","demo":"","image":""},
+    {"name":"Splunk Log Pipeline on AWS","category":"Cloud Security","description":"Provisioned AWS EC2 hosts, built Splunk ingestion pipelines and assessed hosts with Tenable Nessus.","technologies":["AWS EC2","Splunk","Nessus"],"github":"","demo":"","image":""},
+    {"name":"FIN6 Purple-Team Emulation","category":"Threat Intelligence","description":"Mapped FIN6 adversary techniques to detections using AttackIQ and MITRE ATT&CK.","technologies":["AttackIQ","MITRE ATT&CK"],"github":"","demo":"","image":""}
+  ],
+  "statistics": [
+    {"label":"Years in SOC","value":3,"suffix":"+","group":"about"},
+    {"label":"Sectors Monitored","value":4,"suffix":"","group":"about"},
+    {"label":"False Positives Cut","value":25,"suffix":"%","group":"about"},
+    {"label":"Certifications","value":9,"suffix":"","group":"about"},
+    {"label":"SIEM Platforms","value":4,"suffix":"","group":"lab"},
+    {"label":"EDR Platforms","value":4,"suffix":"","group":"lab"},
+    {"label":"Shift Coverage (hrs)","value":24,"suffix":"/7","group":"lab"},
+    {"label":"Frameworks Applied","value":3,"suffix":"","group":"lab"},
+    {"label":"Projects Showcased","value":4,"suffix":"","group":"lab"},
+    {"label":"Industries Covered","value":4,"suffix":"","group":"lab"}
+  ]
+}
