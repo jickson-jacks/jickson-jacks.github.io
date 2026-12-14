@@ -2,7 +2,7 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { Download, Mail } from 'lucide-react'
 import { asset } from '../utils'
 
-const featuredDomains = ['Security Operations', 'Incident Response', 'Threat Detection']
+const featuredDomains = ['Security Operations', 'Threat Intelligence', 'Incident Response', 'Threat Detection']
 
 export default function Hero({ p }) {
   const reduceMotion = useReducedMotion()
@@ -49,7 +49,7 @@ export default function Hero({ p }) {
             <span className="hero-terminal-cursor" aria-hidden />
           </p>
           <p className="hero-summary max-w-xl text-slate-300">
-            24/7 SOC monitoring, incident response, and threat detection. Specializing in SIEM engineering,
+            24/7 SOC monitoring, Threat Intelligence, incident response, and threat detection. Specializing in SIEM engineering,
             alert triage, and proactive blue-team defense.
           </p>
 
